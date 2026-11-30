@@ -1,39 +1,45 @@
 # Daily Job Search Report — 2026-11-30
 
 Candidate: **Arthur Dorchies** — Roubaix, 59100 Lille
-New matching roles found: **6** (showing top 6).
+New matching roles found: **9** (showing top 9).
 
 ## Ranked roles
 
 | # | Score | Role | Company | Location | Link |
 |---|-------|------|---------|----------|------|
-| 1 | 33 | Fullstack Developer Node.JS / Vue.JS or React.JS (M/F) | Magellan Partners | Lille | [offer](https://jobs.smartrecruiters.com/magellan/744000129969240) |
-| 2 | 25 | Développeur(se) Senior Fullstack Node.js / TypeScript / React | Helloworke | Lille Métropole | [offer](https://www.free-work.com/en-gb/tech-it/job-mission/front-end-developer-javascript-node-react-angular-vue/developpeur-se-senior-fullstack-node-js-typescript-react-h-f-lille-metropole) |
-| 3 | 20 | Software Development Engineer Fullstack React / NestJS | Decathlon Technology | Lille (Btwin Village) | [offer](https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/4780475101) |
-| 4 | 19 | Développeur Fullstack | Meritis | Lille | [offer](https://4dayweek.io/job/developpeur-fullstack-at-meritis-f7c55618) |
-| 5 | 16 | Lead Full-Stack Developer (React, Node, TypeScript) | Non précisé | Brussels | [offer](https://www.wearedevelopers.com/en/jobs/ext/5247261/lead-full-stack-developer-react-node-typescript) |
-| 6 | 11 | Full Stack Engineer | In The Pocket | Belgium | [offer](https://job-boards.greenhouse.io/inthepocket/jobs/7067926) |
+| 1 | 25 | Développeur React / Node.js produits connectés (IoT) (H/F) | MD2 INDUSTRIES | 59 - Lille | [offer](https://candidat.francetravail.fr/offres/recherche/detail/216ZDFZ) |
+| 2 | 22 | Développeur Full Stack Analytics (traçabilité) (H/F) | MD2 INDUSTRIES | 59 - Lille | [offer](https://candidat.francetravail.fr/offres/recherche/detail/216ZDFH) |
+| 3 | 18 | Software Engineer FullStack (suivi de livraison e-commerce) (H/F) | MD2 INDUSTRIES | 59 - Lille | [offer](https://candidat.francetravail.fr/offres/recherche/detail/216ZDFT) |
+| 4 | 17 | Développeur Fullstack React / Java Spring Boot (H/F) | MD2 INDUSTRIES | 59 - Villeneuve-d'Ascq | [offer](https://candidat.francetravail.fr/offres/recherche/detail/216ZDDN) |
+| 5 | 15 | Développeur Front-End React Senior (Data et IA) (H/F) | MD2 INDUSTRIES | 59 - Lille | [offer](https://candidat.francetravail.fr/offres/recherche/detail/216ZDFD) |
+| 6 | 15 | Senior Software Engineer Frontend React (H/F) | MD2 INDUSTRIES | 59 - Lille | [offer](https://candidat.francetravail.fr/offres/recherche/detail/216ZDFF) |
+| 7 | 12 | Développeur Fullstack Java / Angular senior, RUN (H/F) | MD2 INDUSTRIES | 59 - Lille | [offer](https://candidat.francetravail.fr/offres/recherche/detail/216ZDCH) |
+| 8 | 8 | Tech Lead / Développeur Senior FullStack Java (H/F) | MD2 INDUSTRIES | 59 - Lille | [offer](https://candidat.francetravail.fr/offres/recherche/detail/216ZDFN) |
+| 9 | 8 | Tech Lead Java éditique / GED (H/F) | MD2 INDUSTRIES | 59 - Lille | [offer](https://candidat.francetravail.fr/offres/recherche/detail/216ZDBL) |
 
 ## Why each fits
 
-1. **Fullstack Developer Node.JS / Vue.JS or React.JS (M/F) — Magellan Partners** (Lille): Recoupe le profil sur : typescript, react, node.js, sql, mongodb.
-2. **Développeur(se) Senior Fullstack Node.js / TypeScript / React — Helloworke** (Lille Métropole): Recoupe le profil sur : typescript, react, node.js, fullstack, full-stack.
-3. **Software Development Engineer Fullstack React / NestJS — Decathlon Technology** (Lille (Btwin Village)): Recoupe le profil sur : typescript, react, fullstack, full-stack.
-4. **Développeur Fullstack — Meritis** (Lille): Recoupe le profil sur : javascript, typescript, react, fullstack, full-stack.
-5. **Lead Full-Stack Developer (React, Node, TypeScript) — Non précisé** (Brussels): Recoupe le profil sur : typescript, react, node.js, full-stack.
-6. **Full Stack Engineer — In The Pocket** (Belgium): Recoupe le profil sur : typescript, react, full stack, full-stack.
+1. **Développeur React / Node.js produits connectés (IoT) (H/F) — MD2 INDUSTRIES** (59 - Lille): Recoupe le profil sur : react, node.js, api.
+2. **Développeur Full Stack Analytics (traçabilité) (H/F) — MD2 INDUSTRIES** (59 - Lille): Recoupe le profil sur : javascript, sql, full stack.
+3. **Software Engineer FullStack (suivi de livraison e-commerce) (H/F) — MD2 INDUSTRIES** (59 - Lille): Recoupe le profil sur : react, api, full stack, fullstack.
+4. **Développeur Fullstack React / Java Spring Boot (H/F) — MD2 INDUSTRIES** (59 - Villeneuve-d'Ascq): Recoupe le profil sur : react, fullstack.
+5. **Développeur Front-End React Senior (Data et IA) (H/F) — MD2 INDUSTRIES** (59 - Lille): Recoupe le profil sur : react.
+6. **Senior Software Engineer Frontend React (H/F) — MD2 INDUSTRIES** (59 - Lille): Recoupe le profil sur : react.
+7. **Développeur Fullstack Java / Angular senior, RUN (H/F) — MD2 INDUSTRIES** (59 - Lille): Recoupe le profil sur : fullstack.
+8. **Tech Lead / Développeur Senior FullStack Java (H/F) — MD2 INDUSTRIES** (59 - Lille): Recoupe le profil sur : javascript, full stack, fullstack, docker.
+9. **Tech Lead Java éditique / GED (H/F) — MD2 INDUSTRIES** (59 - Lille): Recoupe le profil sur : api.
 
 ## Tailored cover letters (top 4)
 
-### 1. Magellan Partners — Fullstack Developer Node.JS / Vue.JS or React.JS (M/F)
-Link: https://jobs.smartrecruiters.com/magellan/744000129969240
+### 1. MD2 INDUSTRIES — Développeur React / Node.js produits connectés (IoT) (H/F)
+Link: https://candidat.francetravail.fr/offres/recherche/detail/216ZDFZ
 
 ```
 Madame, Monsieur,
 
-Développeur Full-stack chez Archimed à Lille, je vous propose ma candidature pour le poste de Fullstack Developer Node.JS / Vue.JS or React.JS (M/F) au sein de Magellan Partners.
+Développeur Full-stack chez Archimed à Lille, je vous propose ma candidature pour le poste de Développeur React / Node.js produits connectés (IoT) (H/F) au sein de MD2 INDUSTRIES.
 
-Au quotidien, j'interviens sur l'ensemble du cycle projet : analyse des besoins, rédaction de spécifications fonctionnelles et techniques, développement front-end (React, TypeScript, Tailwind) et back-end (Node.js, Express, SQL et noSQL), intégration de solutions, correction d'anomalies et livraison client. Les compétences attendues dans votre offre (typescript, react, node.js, sql, mongodb, fullstack) recoupent largement ma pratique actuelle.
+Au quotidien, j'interviens sur l'ensemble du cycle projet : analyse des besoins, rédaction de spécifications fonctionnelles et techniques, développement front-end (React, TypeScript, Tailwind) et back-end (Node.js, Express, SQL et noSQL), intégration de solutions, correction d'anomalies et livraison client. Les compétences attendues dans votre offre (react, node.js, api) recoupent largement ma pratique actuelle.
 
 Rigoureux, orienté solution et habitué au travail d'équipe — qualités affinées par plusieurs années d'enseignement et par la gestion de la relation client — je suis convaincu de pouvoir contribuer rapidement à vos projets, tout en poursuivant ma montée en compétences (actuellement C#/.NET).
 
@@ -44,15 +50,15 @@ Arthur Dorchies
 +33 6 46 87 16 76 — arthurdorchies@gmail.com
 ```
 
-### 2. Helloworke — Développeur(se) Senior Fullstack Node.js / TypeScript / React
-Link: https://www.free-work.com/en-gb/tech-it/job-mission/front-end-developer-javascript-node-react-angular-vue/developpeur-se-senior-fullstack-node-js-typescript-react-h-f-lille-metropole
+### 2. MD2 INDUSTRIES — Développeur Full Stack Analytics (traçabilité) (H/F)
+Link: https://candidat.francetravail.fr/offres/recherche/detail/216ZDFH
 
 ```
 Madame, Monsieur,
 
-Développeur Full-stack chez Archimed à Lille, je vous propose ma candidature pour le poste de Développeur(se) Senior Fullstack Node.js / TypeScript / React au sein de Helloworke.
+Développeur Full-stack chez Archimed à Lille, je vous propose ma candidature pour le poste de Développeur Full Stack Analytics (traçabilité) (H/F) au sein de MD2 INDUSTRIES.
 
-Au quotidien, j'interviens sur l'ensemble du cycle projet : analyse des besoins, rédaction de spécifications fonctionnelles et techniques, développement front-end (React, TypeScript, Tailwind) et back-end (Node.js, Express, SQL et noSQL), intégration de solutions, correction d'anomalies et livraison client. Les compétences attendues dans votre offre (typescript, react, node.js, fullstack, full-stack) recoupent largement ma pratique actuelle.
+Au quotidien, j'interviens sur l'ensemble du cycle projet : analyse des besoins, rédaction de spécifications fonctionnelles et techniques, développement front-end (React, TypeScript, Tailwind) et back-end (Node.js, Express, SQL et noSQL), intégration de solutions, correction d'anomalies et livraison client. Les compétences attendues dans votre offre (javascript, sql, full stack) recoupent largement ma pratique actuelle.
 
 Rigoureux, orienté solution et habitué au travail d'équipe — qualités affinées par plusieurs années d'enseignement et par la gestion de la relation client — je suis convaincu de pouvoir contribuer rapidement à vos projets, tout en poursuivant ma montée en compétences (actuellement C#/.NET).
 
@@ -63,15 +69,15 @@ Arthur Dorchies
 +33 6 46 87 16 76 — arthurdorchies@gmail.com
 ```
 
-### 3. Decathlon Technology — Software Development Engineer Fullstack React / NestJS
-Link: https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/4780475101
+### 3. MD2 INDUSTRIES — Software Engineer FullStack (suivi de livraison e-commerce) (H/F)
+Link: https://candidat.francetravail.fr/offres/recherche/detail/216ZDFT
 
 ```
 Madame, Monsieur,
 
-Développeur Full-stack chez Archimed à Lille, je vous propose ma candidature pour le poste de Software Development Engineer Fullstack React / NestJS au sein de Decathlon Technology.
+Développeur Full-stack chez Archimed à Lille, je vous propose ma candidature pour le poste de Software Engineer FullStack (suivi de livraison e-commerce) (H/F) au sein de MD2 INDUSTRIES.
 
-Au quotidien, j'interviens sur l'ensemble du cycle projet : analyse des besoins, rédaction de spécifications fonctionnelles et techniques, développement front-end (React, TypeScript, Tailwind) et back-end (Node.js, Express, SQL et noSQL), intégration de solutions, correction d'anomalies et livraison client. Les compétences attendues dans votre offre (typescript, react, fullstack, full-stack) recoupent largement ma pratique actuelle.
+Au quotidien, j'interviens sur l'ensemble du cycle projet : analyse des besoins, rédaction de spécifications fonctionnelles et techniques, développement front-end (React, TypeScript, Tailwind) et back-end (Node.js, Express, SQL et noSQL), intégration de solutions, correction d'anomalies et livraison client. Les compétences attendues dans votre offre (react, api, full stack, fullstack) recoupent largement ma pratique actuelle.
 
 Rigoureux, orienté solution et habitué au travail d'équipe — qualités affinées par plusieurs années d'enseignement et par la gestion de la relation client — je suis convaincu de pouvoir contribuer rapidement à vos projets, tout en poursuivant ma montée en compétences (actuellement C#/.NET).
 
@@ -82,15 +88,15 @@ Arthur Dorchies
 +33 6 46 87 16 76 — arthurdorchies@gmail.com
 ```
 
-### 4. Meritis — Développeur Fullstack
-Link: https://4dayweek.io/job/developpeur-fullstack-at-meritis-f7c55618
+### 4. MD2 INDUSTRIES — Développeur Fullstack React / Java Spring Boot (H/F)
+Link: https://candidat.francetravail.fr/offres/recherche/detail/216ZDDN
 
 ```
 Madame, Monsieur,
 
-Développeur Full-stack chez Archimed à Lille, je vous propose ma candidature pour le poste de Développeur Fullstack au sein de Meritis.
+Développeur Full-stack chez Archimed à Lille, je vous propose ma candidature pour le poste de Développeur Fullstack React / Java Spring Boot (H/F) au sein de MD2 INDUSTRIES.
 
-Au quotidien, j'interviens sur l'ensemble du cycle projet : analyse des besoins, rédaction de spécifications fonctionnelles et techniques, développement front-end (React, TypeScript, Tailwind) et back-end (Node.js, Express, SQL et noSQL), intégration de solutions, correction d'anomalies et livraison client. Les compétences attendues dans votre offre (javascript, typescript, react, fullstack, full-stack) recoupent largement ma pratique actuelle.
+Au quotidien, j'interviens sur l'ensemble du cycle projet : analyse des besoins, rédaction de spécifications fonctionnelles et techniques, développement front-end (React, TypeScript, Tailwind) et back-end (Node.js, Express, SQL et noSQL), intégration de solutions, correction d'anomalies et livraison client. Les compétences attendues dans votre offre (react, fullstack) recoupent largement ma pratique actuelle.
 
 Rigoureux, orienté solution et habitué au travail d'équipe — qualités affinées par plusieurs années d'enseignement et par la gestion de la relation client — je suis convaincu de pouvoir contribuer rapidement à vos projets, tout en poursuivant ma montée en compétences (actuellement C#/.NET).
 
