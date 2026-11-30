@@ -1,5 +1,71 @@
 [
   {
+    "id": "https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/4780475101",
+    "source": "websearch",
+    "title": "Software Development Engineer Fullstack React / NestJS",
+    "company": "Decathlon Technology",
+    "location": "Lille (Btwin Village)",
+    "contract": "",
+    "url": "https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/4780475101",
+    "date": "2026-11-30",
+    "description": "Full-stack React + NestJS (TypeScript) engineer at Decathlon's Lille tech hub."
+  },
+  {
+    "id": "https://jobs.smartrecruiters.com/magellan/744000129969240",
+    "source": "websearch",
+    "title": "Fullstack Developer Node.JS / Vue.JS or React.JS (M/F)",
+    "company": "Magellan Partners",
+    "location": "Lille",
+    "contract": "CDI",
+    "url": "https://jobs.smartrecruiters.com/magellan/744000129969240",
+    "date": "2026-11-30",
+    "description": "Node.js + React/Vue TypeScript full-stack role, SQL/MongoDB, €40–48k."
+  },
+  {
+    "id": "https://www.free-work.com/en-gb/tech-it/job-mission/front-end-developer-javascript-node-react-angular-vue/developpeur-se-senior-fullstack-node-js-typescript-react-h-f-lille-metropole",
+    "source": "websearch",
+    "title": "Développeur(se) Senior Fullstack Node.js / TypeScript / React",
+    "company": "Helloworke",
+    "location": "Lille Métropole",
+    "contract": "",
+    "url": "https://www.free-work.com/en-gb/tech-it/job-mission/front-end-developer-javascript-node-react-angular-vue/developpeur-se-senior-fullstack-node-js-typescript-react-h-f-lille-metropole",
+    "date": "2026-11-30",
+    "description": "Hybrid Node.js/TypeScript/React full-stack role, 2–5 years experience, €40–48k."
+  },
+  {
+    "id": "https://4dayweek.io/job/developpeur-fullstack-at-meritis-f7c55618",
+    "source": "websearch",
+    "title": "Développeur Fullstack",
+    "company": "Meritis",
+    "location": "Lille",
+    "contract": "",
+    "url": "https://4dayweek.io/job/developpeur-fullstack-at-meritis-f7c55618",
+    "date": "2026-11-30",
+    "description": "On-site Lille full-stack role with React/Angular/Vue and JavaScript or TypeScript."
+  },
+  {
+    "id": "https://www.wearedevelopers.com/en/jobs/ext/5247261/lead-full-stack-developer-react-node-typescript",
+    "source": "websearch",
+    "title": "Lead Full-Stack Developer (React, Node, TypeScript)",
+    "company": "Non précisé",
+    "location": "Brussels",
+    "contract": "",
+    "url": "https://www.wearedevelopers.com/en/jobs/ext/5247261/lead-full-stack-developer-react-node-typescript",
+    "date": "2026-11-30",
+    "description": "Lead full-stack role on a React, Node.js and TypeScript stack."
+  },
+  {
+    "id": "https://job-boards.greenhouse.io/inthepocket/jobs/7067926",
+    "source": "websearch",
+    "title": "Full Stack Engineer",
+    "company": "In The Pocket",
+    "location": "Belgium",
+    "contract": "",
+    "url": "https://job-boards.greenhouse.io/inthepocket/jobs/7067926",
+    "date": "2026-11-30",
+    "description": "Full-stack engineer at Belgian digital product studio In The Pocket (TypeScript/React)."
+  },
+  {
     "id": "https://jobs.lever.co/sfeir/3dedba78-474e-40f9-b427-8c769c0678a0",
     "source": "websearch",
     "title": "Développeur(euse) JavaScript expérimenté(e)",
@@ -207,16 +273,5 @@
     "url": "https://emploi.ville-lattes.fr/offre/i_945258f0547212b07560bc63bd81a119",
     "date": "2026-11-02",
     "description": "Développeur fullstack Node.js/React/Vue.js en CDI chez Astek à Lille."
-  },
-  {
-    "id": "https://www.engagement-jeunes.com/fr/detail-offre/37790431/cdi-swiss-life-concepteur-developpeur-digital-angular-nodejs-aws-f-h.html",
-    "source": "websearch",
-    "title": "Concepteur Développeur Digital (Angular, NodeJS, AWS)",
-    "company": "Swiss Life",
-    "location": "Roubaix",
-    "contract": "CDI",
-    "url": "https://www.engagement-jeunes.com/fr/detail-offre/37790431/cdi-swiss-life-concepteur-developpeur-digital-angular-nodejs-aws-f-h.html",
-    "date": "2026-10-26",
-    "description": "CDI Direction des Études, Node.js/Angular/AWS, Agile Scrum, CI/CD Jenkins, télétravail fréquent."
   }
 ]
