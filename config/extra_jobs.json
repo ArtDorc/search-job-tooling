@@ -1,5 +1,104 @@
 [
   {
+    "id": "https://www.welcometothejungle.com/en-GB/companies/listen-too/jobs/developpeur-full-stack-lille_lille",
+    "source": "websearch",
+    "title": "Développeur FullStack confirmé.e",
+    "company": "Listen too",
+    "location": "Lille",
+    "contract": "",
+    "url": "https://www.welcometothejungle.com/en-GB/companies/listen-too/jobs/developpeur-full-stack-lille_lille",
+    "date": "2026-12-07",
+    "description": "Full-stack developer role on technology-heavy projects at a Lille company, posted on Welcome to the Jungle."
+  },
+  {
+    "id": "https://www.welcometothejungle.com/fr/companies/tata-consultancy-services/jobs/ui-engineer-m-f_lille",
+    "source": "websearch",
+    "title": "Frontend Developer (React / Angular) (M/F)",
+    "company": "Tata Consultancy Services",
+    "location": "Lille",
+    "contract": "CDI",
+    "url": "https://www.welcometothejungle.com/fr/companies/tata-consultancy-services/jobs/ui-engineer-m-f_lille",
+    "date": "2026-12-07",
+    "description": "Front-end React/Angular UI engineer role in TCS's Lille office."
+  },
+  {
+    "id": "https://www.hellowork.com/fr-fr/emplois/78102307.html",
+    "source": "websearch",
+    "title": "Tech Lead JavaScript",
+    "company": "Niji",
+    "location": "Lille",
+    "contract": "CDI",
+    "url": "https://www.hellowork.com/fr-fr/emplois/78102307.html",
+    "date": "2026-12-07",
+    "description": "JavaScript tech lead role at the Niji digital agency in Lille."
+  },
+  {
+    "id": "https://www.free-work.com/en-gb/tech-it/job-mission/other-language-developer-cobol-perl-vba-ruby-shell-etc/developpeur-full-stack-nodejs-reactjs-h-f-cdi-lille",
+    "source": "websearch",
+    "title": "Développeur Full Stack NodeJS / ReactJS (H/F)",
+    "company": "ASAP Technologies",
+    "location": "Lille",
+    "contract": "CDI",
+    "url": "https://www.free-work.com/en-gb/tech-it/job-mission/other-language-developer-cobol-perl-vba-ruby-shell-etc/developpeur-full-stack-nodejs-reactjs-h-f-cdi-lille",
+    "date": "2026-12-07",
+    "description": "Hybrid Node.js/React full-stack CDI in Lille, 5–10 years of experience."
+  },
+  {
+    "id": "https://jobs.lever.co/sfeir/bf2cc748-4700-488b-aca6-9d45c6926ac7",
+    "source": "websearch",
+    "title": "Ingénieur(e) DevOps/cloud expérimenté(e)",
+    "company": "SFEIR",
+    "location": "Lille",
+    "contract": "CDI",
+    "url": "https://jobs.lever.co/sfeir/bf2cc748-4700-488b-aca6-9d45c6926ac7",
+    "date": "2026-12-07",
+    "description": "Hybrid DevOps/cloud engineer CDI at SFEIR Lille, a fit for the DevOps/Cloud side of the profile."
+  },
+  {
+    "id": "https://www.pauwelsconsulting.com/job/3d95e6f4-3418-11f1-8c19-3f513125edd2/lead-backstage-developer-reactnode",
+    "source": "websearch",
+    "title": "Lead Backstage Developer – React/Node",
+    "company": "Pauwels Consulting",
+    "location": "Brussels",
+    "contract": "",
+    "url": "https://www.pauwelsconsulting.com/job/3d95e6f4-3418-11f1-8c19-3f513125edd2/lead-backstage-developer-reactnode",
+    "date": "2026-12-07",
+    "description": "Hybrid (2 days onsite) Backstage developer-portal lead for an energy-sector client; Node.js + React."
+  },
+  {
+    "id": "https://www.pauwelsconsulting.com/job/9a5b8c45-2861-11f1-9357-bb2a88f6a21f/full-stack-developer-nodejstsreact",
+    "source": "websearch",
+    "title": "Full Stack Developer – Node.js/TS/React",
+    "company": "Pauwels Consulting",
+    "location": "Brussels",
+    "contract": "",
+    "url": "https://www.pauwelsconsulting.com/job/9a5b8c45-2861-11f1-9357-bb2a88f6a21f/full-stack-developer-nodejstsreact",
+    "date": "2026-12-07",
+    "description": "Node.js/TypeScript + React full-stack consultant role in Belgium."
+  },
+  {
+    "id": "https://www.pauwelsconsulting.com/job/88b5c003-13db-11f1-acf0-a99182258acd/full-stack-developer-typescriptnodereactjs",
+    "source": "websearch",
+    "title": "Full Stack Developer – TypeScript/Node/ReactJS",
+    "company": "Pauwels Consulting",
+    "location": "Brussels",
+    "contract": "",
+    "url": "https://www.pauwelsconsulting.com/job/88b5c003-13db-11f1-acf0-a99182258acd/full-stack-developer-typescriptnodereactjs",
+    "date": "2026-12-07",
+    "description": "TypeScript, Node.js and React full-stack consultant role in Belgium."
+  },
+  {
+    "id": "https://www.wearedevelopers.com/en/jobs/ext/6605866/full-stack-developer-sitecoreai-migration",
+    "source": "websearch",
+    "title": "Full Stack Developer - SitecoreAI Migration",
+    "company": "Non précisé (Elia Group project)",
+    "location": "Brussels",
+    "contract": "",
+    "url": "https://www.wearedevelopers.com/en/jobs/ext/6605866/full-stack-developer-sitecoreai-migration",
+    "date": "2026-12-07",
+    "description": "React/Next.js + Node.js (NestJS) TypeScript developer migrating Elia Group's internal platform to SitecoreAI."
+  },
+  {
     "id": "https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/4780475101",
     "source": "websearch",
     "title": "Software Development Engineer Fullstack React / NestJS",
@@ -262,16 +361,5 @@
     "url": "https://www.oliverjames.com/job/node-dot-js-and-react-dot-js-developer-brussels-latest-technologies",
     "date": "2026-11-09",
     "description": "Hybrid full-time Node.js/React/TypeScript role in Brussels."
-  },
-  {
-    "id": "https://emploi.ville-lattes.fr/offre/i_945258f0547212b07560bc63bd81a119",
-    "source": "websearch",
-    "title": "Développeur Fullstack (Node.js / React / Vue.js)",
-    "company": "Astek",
-    "location": "Lille",
-    "contract": "CDI",
-    "url": "https://emploi.ville-lattes.fr/offre/i_945258f0547212b07560bc63bd81a119",
-    "date": "2026-11-02",
-    "description": "Développeur fullstack Node.js/React/Vue.js en CDI chez Astek à Lille."
   }
 ]
