@@ -1,5 +1,126 @@
 [
   {
+    "id": "https://jobs.lever.co/Qover/5b0a700f-ac11-4684-9ee6-484300f4c86b",
+    "source": "websearch",
+    "title": "Full Stack Software Engineer (Node.js, TypeScript)",
+    "company": "Qover",
+    "location": "Brussels",
+    "contract": "CDI",
+    "url": "https://jobs.lever.co/Qover/5b0a700f-ac11-4684-9ee6-484300f4c86b",
+    "date": "2026-12-14",
+    "description": "Permanent hybrid full-stack role at insurtech Qover in Brussels, centred on Node.js and TypeScript."
+  },
+  {
+    "id": "https://job.lumapps.com/jobs/7277019-software-engineer-backend-python-nodejs-typescript-h-f-paris-lille",
+    "source": "websearch",
+    "title": "Software Engineer Backend - Python / NodeJS / TypeScript (Paris, Lille)",
+    "company": "LumApps",
+    "location": "Lille",
+    "contract": "CDI",
+    "url": "https://job.lumapps.com/jobs/7277019-software-engineer-backend-python-nodejs-typescript-h-f-paris-lille",
+    "date": "2026-12-14",
+    "description": "Hybrid backend engineer at SaaS vendor LumApps working with Node/TypeScript, Fastify, PostgreSQL and Redis; Lille or Paris."
+  },
+  {
+    "id": "https://www.welcometothejungle.com/en/companies/nexton-consulting/jobs/developpeur-fullstack-h-f_lille_NEXTO_8j0zY97",
+    "source": "websearch",
+    "title": "Développeur Fullstack Java / React H/F",
+    "company": "NEXTON",
+    "location": "Lille",
+    "contract": "CDI",
+    "url": "https://www.welcometothejungle.com/en/companies/nexton-consulting/jobs/developpeur-fullstack-h-f_lille_NEXTO_8j0zY97",
+    "date": "2026-12-14",
+    "description": "Full-stack Java/React CDI in Lille; TypeScript, Node.js and AWS experience particularly valued."
+  },
+  {
+    "id": "https://www.wearedevelopers.com/en/jobs/ext/6278415/fullstack-software-engineer",
+    "source": "websearch",
+    "title": "Fullstack Software Engineer",
+    "company": "MentionLab",
+    "location": "Brussels",
+    "contract": "",
+    "url": "https://www.wearedevelopers.com/en/jobs/ext/6278415/fullstack-software-engineer",
+    "date": "2026-12-14",
+    "description": "TypeScript/React front end with NestJS, PostgreSQL and Redis back end, building APIs, UIs and data pipelines in Brussels."
+  },
+  {
+    "id": "https://www.wearedevelopers.com/jobs/ext/6374188/full-stack-developer",
+    "source": "websearch",
+    "title": "Full Stack Developer",
+    "company": "OneTech Solutions BV",
+    "location": "Brussels",
+    "contract": "CDI",
+    "url": "https://www.wearedevelopers.com/jobs/ext/6374188/full-stack-developer",
+    "date": "2026-12-14",
+    "description": "Permanent full-time full-stack role (React, Node.js, Python/FastAPI) on a digital transformation project in Brussels."
+  },
+  {
+    "id": "https://www.wearedevelopers.com/en/jobs/ext/6725620/medior-full-stack-developer-frontend-focus",
+    "source": "websearch",
+    "title": "Medior Full Stack Developer (Frontend Focus)",
+    "company": "AKQA",
+    "location": "Brussels (Wezembeek-Oppem)",
+    "contract": "",
+    "url": "https://www.wearedevelopers.com/en/jobs/ext/6725620/medior-full-stack-developer-frontend-focus",
+    "date": "2026-12-14",
+    "description": "Frontend-leaning full-stack role at AKQA's Brussels studio building interactive web apps with React, Next.js and TypeScript."
+  },
+  {
+    "id": "https://www.idlen.io/jobs/developpeur-se-expert-e-front-end-react-et-next-js-idlen-jobs/",
+    "source": "websearch",
+    "title": "Développeur·se expert·e Front-end React et Next.js",
+    "company": "Shape It",
+    "location": "Lille",
+    "contract": "CDI",
+    "url": "https://www.idlen.io/jobs/developpeur-se-expert-e-front-end-react-et-next-js-idlen-jobs/",
+    "date": "2026-12-14",
+    "description": "Hybrid React/Next.js front-end expert role in Lille, €38–48k."
+  },
+  {
+    "id": "https://www.free-work.com/en-gb/tech-it/job-mission/other-language-developer-cobol-perl-vba-ruby-shell-etc/developpeur-full-stack-typescript-reactjs-aws-h-f",
+    "source": "websearch",
+    "title": "Développeur Full Stack TypeScript/ReactJS/AWS H/F",
+    "company": "Objectware",
+    "location": "Lille",
+    "contract": "CDI",
+    "url": "https://www.free-work.com/en-gb/tech-it/job-mission/other-language-developer-cobol-perl-vba-ruby-shell-etc/developpeur-full-stack-typescript-reactjs-aws-h-f",
+    "date": "2026-12-14",
+    "description": "Hybrid full-stack TypeScript/React developer on AWS for consultancy Objectware in Lille."
+  },
+  {
+    "id": "https://www.welcometothejungle.com/fr/companies/stormshield/jobs/ingenieur-devops-sre-f-h_lille",
+    "source": "websearch",
+    "title": "Ingénieur DevOps / SRE F/H",
+    "company": "Stormshield",
+    "location": "Lille",
+    "contract": "CDI",
+    "url": "https://www.welcometothejungle.com/fr/companies/stormshield/jobs/ingenieur-devops-sre-f-h_lille",
+    "date": "2026-12-14",
+    "description": "DevOps/SRE at cybersecurity vendor Stormshield in Lille, using PowerShell, Bash, Python and YAML on European public clouds."
+  },
+  {
+    "id": "https://fr.jooble.org/jdp/348202550196918898",
+    "source": "websearch",
+    "title": "Ingénieur DevOps / Cloud Azure H/F",
+    "company": "Néo-Soft",
+    "location": "Lille",
+    "contract": "CDI",
+    "url": "https://fr.jooble.org/jdp/348202550196918898",
+    "date": "2026-12-14",
+    "description": "Azure DevOps/Cloud engineer CDI (€45–55k): Terraform/Bicep, Azure DevOps, AKS, PowerShell or Bash."
+  },
+  {
+    "id": "https://www.free-work.com/en-gb/tech-it/job-mission/cloud-devops-engineer/ingenieur-cloud-azure-devops-h-f-specialiste-migration-iac-h-f-lille",
+    "source": "websearch",
+    "title": "Ingénieur Cloud Azure DevOps – spécialiste migration IaC H/F",
+    "company": "Helpline",
+    "location": "Marcq-en-Barœul (Lille Métropole)",
+    "contract": "CDI",
+    "url": "https://www.free-work.com/en-gb/tech-it/job-mission/cloud-devops-engineer/ingenieur-cloud-azure-devops-h-f-specialiste-migration-iac-h-f-lille",
+    "date": "2026-12-14",
+    "description": "Azure migration & infrastructure-as-code specialist in Lille metro; AZ-104/AZ-305 expected."
+  },
+  {
     "id": "https://www.welcometothejungle.com/en-GB/companies/listen-too/jobs/developpeur-full-stack-lille_lille",
     "source": "websearch",
     "title": "Développeur FullStack confirmé.e",
@@ -317,49 +438,5 @@
     "url": "https://hw.glich.co/jobboard/jobs/ingenieure-devops-infrastructure-lille-at-sopra-steria-slwgdw",
     "date": "2026-11-16",
     "description": "DevOps infra à Lille (Digital Platform Services): Docker/Kubernetes/OpenShift, scripting PowerShell, environnements Microsoft et Linux."
-  },
-  {
-    "id": "https://candidat.francetravail.fr/offres/recherche/detail/6262934",
-    "source": "websearch",
-    "title": "Développeur Full Stack H/F",
-    "company": "Non précisé",
-    "location": "Roubaix",
-    "contract": "CDI",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/6262934",
-    "date": "2026-11-09",
-    "description": "Poste de développeur full stack à Roubaix."
-  },
-  {
-    "id": "https://candidat.francetravail.fr/offres/recherche/detail/6270993",
-    "source": "websearch",
-    "title": "Senior Cloud & DevOps Engineer H/F",
-    "company": "Non précisé",
-    "location": "Lille",
-    "contract": "",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/6270993",
-    "date": "2026-11-09",
-    "description": "Senior cloud & DevOps engineer à Lille."
-  },
-  {
-    "id": "https://candidat.francetravail.fr/offres/recherche/detail/6270949",
-    "source": "websearch",
-    "title": "Senior AWS Cloud & DevOps Engineer H/F",
-    "company": "Non précisé",
-    "location": "Lille",
-    "contract": "",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/6270949",
-    "date": "2026-11-09",
-    "description": "Senior AWS cloud & DevOps engineer à Lille."
-  },
-  {
-    "id": "https://www.oliverjames.com/job/node-dot-js-and-react-dot-js-developer-brussels-latest-technologies",
-    "source": "websearch",
-    "title": "Node.js and React.js Developer",
-    "company": "Oliver James",
-    "location": "Brussels",
-    "contract": "",
-    "url": "https://www.oliverjames.com/job/node-dot-js-and-react-dot-js-developer-brussels-latest-technologies",
-    "date": "2026-11-09",
-    "description": "Hybrid full-time Node.js/React/TypeScript role in Brussels."
   }
 ]
