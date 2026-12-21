@@ -1,5 +1,82 @@
 [
   {
+    "id": "https://talentfair.euratechnologies.com/offres/44fde236-a213-4b49-bb77-23e0aa452f11",
+    "source": "websearch",
+    "title": "Développeur Front-End React (F/H)",
+    "company": "Welleat",
+    "location": "Lille (EuraTechnologies)",
+    "contract": "CDI",
+    "url": "https://talentfair.euratechnologies.com/offres/44fde236-a213-4b49-bb77-23e0aa452f11",
+    "date": "2026-12-21",
+    "description": "Front React hybride à EuraTechnologies, CDI ou freelance, 3 ans d'expérience minimum."
+  },
+  {
+    "id": "https://www.shecodes.io/jobs/fullstack-engineer-aso-squad-apptweak-ae6def",
+    "source": "websearch",
+    "title": "Fullstack Engineer - ASO Squad",
+    "company": "AppTweak",
+    "location": "Brussels",
+    "contract": "CDI",
+    "url": "https://www.shecodes.io/jobs/fullstack-engineer-aso-squad-apptweak-ae6def",
+    "date": "2026-12-21",
+    "description": "Fullstack React/TypeScript hybride à Bruxelles chez une scale-up SaaS ASO, niveau confirmé."
+  },
+  {
+    "id": "https://www.wearedevelopers.com/en/jobs/ext/6739679/senior-full-stack-engineer-react-typescript",
+    "source": "websearch",
+    "title": "Senior Full Stack Engineer (React/TypeScript)",
+    "company": "Non précisé",
+    "location": "Brussels",
+    "contract": "CDI",
+    "url": "https://www.wearedevelopers.com/en/jobs/ext/6739679/senior-full-stack-engineer-react-typescript",
+    "date": "2026-12-21",
+    "description": "Fullstack senior React/TypeScript à Bruxelles, CDI temps plein, salaire affiché ~90 k€."
+  },
+  {
+    "id": "https://www.wearedevelopers.com/en/jobs/ext/6199191/frontend-focused-developer-typescript-react-ux-ui",
+    "source": "websearch",
+    "title": "Frontend-Focused Developer (TypeScript / React / UX/UI)",
+    "company": "Non précisé",
+    "location": "Brussels",
+    "contract": "",
+    "url": "https://www.wearedevelopers.com/en/jobs/ext/6199191/frontend-focused-developer-typescript-react-ux-ui",
+    "date": "2026-12-21",
+    "description": "Développeur orienté front TypeScript/React avec forte sensibilité UX/UI à Bruxelles."
+  },
+  {
+    "id": "https://www.wearedevelopers.com/en/jobs/ext/5228383/sagacify-full-stack-developer-m-v-x",
+    "source": "websearch",
+    "title": "Full-Stack Developer M/V/X",
+    "company": "Sagacify",
+    "location": "Woluwe-Saint-Pierre (Brussels)",
+    "contract": "CDI",
+    "url": "https://www.wearedevelopers.com/en/jobs/ext/5228383/sagacify-full-stack-developer-m-v-x",
+    "date": "2026-12-21",
+    "description": "Fullstack TypeScript/Node.js/React chez une société IA bruxelloise, CDI temps plein."
+  },
+  {
+    "id": "https://www.wearedevelopers.com/en/jobs/ext/5793523/full-stack-react-js",
+    "source": "websearch",
+    "title": "Full Stack React JS",
+    "company": "Keystone Solutions",
+    "location": "Brussels",
+    "contract": "CDI",
+    "url": "https://www.wearedevelopers.com/en/jobs/ext/5793523/full-stack-react-js",
+    "date": "2026-12-21",
+    "description": "Mission consulting fullstack JavaScript/Node.js/React sur une web app existante à Bruxelles, CDI."
+  },
+  {
+    "id": "https://job-boards.greenhouse.io/inthepocket/jobs/8078914",
+    "source": "websearch",
+    "title": "Software Engineer",
+    "company": "In The Pocket",
+    "location": "Belgium",
+    "contract": "",
+    "url": "https://job-boards.greenhouse.io/inthepocket/jobs/8078914",
+    "date": "2026-12-21",
+    "description": "Agence digitale belge (apps web/mobile), poste ingénieur logiciel ; à vérifier stack et localisation."
+  },
+  {
     "id": "https://jobs.lever.co/Qover/5b0a700f-ac11-4684-9ee6-484300f4c86b",
     "source": "websearch",
     "title": "Full Stack Software Engineer (Node.js, TypeScript)",
@@ -361,82 +438,5 @@
     "url": "https://www.vdab.be/vindeenjob/vacatures/74964495/fullstack-engineer-scale-up-tech",
     "date": "2026-11-23",
     "description": "Full-stack engineer at a Belgian tech scale-up, TypeScript/React/Node ecosystem."
-  },
-  {
-    "id": "https://www.pauwelsconsulting.com/job/f0e9e66b-4cb5-4a85-b36f-b384ef026c2a/full-stack-developer-react-nodejs",
-    "source": "websearch",
-    "title": "Full Stack Developer (React & Node.js)",
-    "company": "Pauwels Consulting",
-    "location": "Brussels",
-    "contract": "CDI",
-    "url": "https://www.pauwelsconsulting.com/job/f0e9e66b-4cb5-4a85-b36f-b384ef026c2a/full-stack-developer-react-nodejs",
-    "date": "2026-11-16",
-    "description": "Medior full-time hybrid consultancy role in Brussels on React and Node.js; permanent hires welcome."
-  },
-  {
-    "id": "https://www.pauwelsconsulting.com/job/02e98acb-1915-4e68-ba40-b46287ef160c/full-stack-developer-reactnextjs",
-    "source": "websearch",
-    "title": "Full Stack Developer (React/Next.js)",
-    "company": "Pauwels Consulting",
-    "location": "Brussels",
-    "contract": "",
-    "url": "https://www.pauwelsconsulting.com/job/02e98acb-1915-4e68-ba40-b46287ef160c/full-stack-developer-reactnextjs",
-    "date": "2026-11-16",
-    "description": "Full-stack React/Next.js consultancy role based in Brussels."
-  },
-  {
-    "id": "https://javascript.jobs/job/full-stack-typescript-developer-1",
-    "source": "websearch",
-    "title": "Full Stack TypeScript Developer",
-    "company": "Marker.io",
-    "location": "Brussels",
-    "contract": "CDI",
-    "url": "https://javascript.jobs/job/full-stack-typescript-developer-1",
-    "date": "2026-11-16",
-    "description": "Brussels SaaS startup, TypeScript on Vue.js/Node.js/MongoDB; hybrid if Brussels-based or remote."
-  },
-  {
-    "id": "https://career.io/job/frontend-developer-brussels-perfect-match-20fa9f72cff2ddec4ef103e9ecdeafaa",
-    "source": "websearch",
-    "title": "Frontend Developer (React / TypeScript)",
-    "company": "Perfect Match",
-    "location": "Brussels",
-    "contract": "CDI",
-    "url": "https://career.io/job/frontend-developer-brussels-perfect-match-20fa9f72cff2ddec4ef103e9ecdeafaa",
-    "date": "2026-11-16",
-    "description": "Permanent hybrid frontend/full-stack role in Brussels requiring JS/TS, React and API integration."
-  },
-  {
-    "id": "https://jobs.nodegree.com/organizations/paynovate/jobs/software-engineer-J807d383b6e90458c9ba7a7f534a4c69a_ONoDegreejnw1Dw13VD",
-    "source": "websearch",
-    "title": "Software Engineer (Backend - TypeScript / PHP)",
-    "company": "Paynovate",
-    "location": "Brussels",
-    "contract": "",
-    "url": "https://jobs.nodegree.com/organizations/paynovate/jobs/software-engineer-J807d383b6e90458c9ba7a7f534a4c69a_ONoDegreejnw1Dw13VD",
-    "date": "2026-11-16",
-    "description": "Backend engineer at a regulated Brussels fintech, TypeScript services alongside a legacy PHP stack."
-  },
-  {
-    "id": "https://www.hellowork.com/fr-fr/emplois/79838113.html",
-    "source": "websearch",
-    "title": "Développeur Fullstack H/F",
-    "company": "Consort Group",
-    "location": "Lille",
-    "contract": "CDI",
-    "url": "https://www.hellowork.com/fr-fr/emplois/79838113.html",
-    "date": "2026-11-16",
-    "description": "CDI fullstack à Lille avec télétravail partiel, 1 à 7 ans d'expérience."
-  },
-  {
-    "id": "https://hw.glich.co/jobboard/jobs/ingenieure-devops-infrastructure-lille-at-sopra-steria-slwgdw",
-    "source": "websearch",
-    "title": "Ingénieur(e) DevOps - Infrastructure",
-    "company": "Sopra Steria",
-    "location": "Lille",
-    "contract": "",
-    "url": "https://hw.glich.co/jobboard/jobs/ingenieure-devops-infrastructure-lille-at-sopra-steria-slwgdw",
-    "date": "2026-11-16",
-    "description": "DevOps infra à Lille (Digital Platform Services): Docker/Kubernetes/OpenShift, scripting PowerShell, environnements Microsoft et Linux."
   }
 ]
