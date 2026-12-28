@@ -1,5 +1,82 @@
 [
   {
+    "id": "https://talentfair.euratechnologies.com/offres/01f8f981-ae14-4eba-bca9-2293cc8b92d0",
+    "source": "websearch",
+    "title": "Développeur Full-Stack (Node.js / NestJS / Angular)",
+    "company": "iAVC",
+    "location": "Lille (EuraTechnologies)",
+    "contract": "CDI",
+    "url": "https://talentfair.euratechnologies.com/offres/01f8f981-ae14-4eba-bca9-2293cc8b92d0",
+    "date": "2026-12-28",
+    "description": "Fullstack TypeScript, NestJS, Angular, PostgreSQL sur une application santé, 40-45 k€, début 1er mars 2027. Annonce du Talent Fair d'octobre 2026 : disponibilité à vérifier."
+  },
+  {
+    "id": "https://freehire.me/jobs/developpeur-full-stack-node-js-nestjs-esenca-5bsz4qj6",
+    "source": "websearch",
+    "title": "Développeur Full Stack Node.js / NestJS",
+    "company": "Esenca",
+    "location": "Métropole lilloise (Lille)",
+    "contract": "Freelance / CDI",
+    "url": "https://freehire.me/jobs/developpeur-full-stack-node-js-nestjs-esenca-5bsz4qj6",
+    "date": "2026-12-28",
+    "description": "TypeScript, Node.js/NestJS, Prisma, React, PostgreSQL, Kafka ; hybride (3 jours sur site), démarrage début janvier, durée 3 ans."
+  },
+  {
+    "id": "https://www.glassdoor.fr/job-listing/developpeur-se-web-fullstack-js-ts-nod-studio-JV_IC3062963_KO0,34_KE35,45.htm?jl=1008279975105",
+    "source": "websearch",
+    "title": "Développeur/se web fullstack JS / TS",
+    "company": "NoD Studio",
+    "location": "Tourcoing",
+    "contract": "CDI",
+    "url": "https://www.glassdoor.fr/job-listing/developpeur-se-web-fullstack-js-ts-nod-studio-JV_IC3062963_KO0,34_KE35,45.htm?jl=1008279975105",
+    "date": "2026-12-28",
+    "description": "JavaScript, TypeScript, Node.js et React, hybride à Tourcoing, 2 ans d'expérience, 30-40 k€. Date de publication inconnue : disponibilité à vérifier."
+  },
+  {
+    "id": "https://www.welcometothejungle.com/fr/companies/shape-it/jobs/devops-cloud-azure_lille_SI_4NJmx98",
+    "source": "websearch",
+    "title": "DevOps Cloud Azure",
+    "company": "Shape It",
+    "location": "Lille",
+    "contract": "CDI",
+    "url": "https://www.welcometothejungle.com/fr/companies/shape-it/jobs/devops-cloud-azure_lille_SI_4NJmx98",
+    "date": "2026-12-28",
+    "description": "DevOps Azure, Kubernetes, Terraform, hybride à Lille, plus de 4 ans d'expérience, 38-50 k€. Publiée vers le 05/10/2026 : disponibilité à vérifier."
+  },
+  {
+    "id": "https://freehire.me/jobs/ingenieur-devops-cloud-ci-cd-sre-exalt-ph5pr2ov",
+    "source": "websearch",
+    "title": "Ingénieur DevOps - Cloud, CI/CD & SRE",
+    "company": "eXalt",
+    "location": "Lille",
+    "contract": "CDI",
+    "url": "https://freehire.me/jobs/ingenieur-devops-cloud-ci-cd-sre-exalt-ph5pr2ov",
+    "date": "2026-12-28",
+    "description": "DevOps cloud (AWS, Azure ou GCP) et CI/CD en CDI à Lille. Date de publication inconnue : disponibilité à vérifier."
+  },
+  {
+    "id": "https://freehire.me/jobs/ingenieur-devops-azure-cloud-devops-engineer-bruxelles-belgique-gamme-solutions-agues5sh",
+    "source": "websearch",
+    "title": "Ingénieur DevOps Azure / Cloud DevOps Engineer",
+    "company": "Gamme Solutions",
+    "location": "Bruxelles",
+    "contract": "",
+    "url": "https://freehire.me/jobs/ingenieur-devops-azure-cloud-devops-engineer-bruxelles-belgique-gamme-solutions-agues5sh",
+    "date": "2026-12-28",
+    "description": "DevOps Microsoft Azure, automatisation d'infrastructure et conteneurs à Bruxelles. Contrat et date non précisés : à vérifier."
+  },
+  {
+    "id": "https://freehire.me/jobs/cloud-devops-engineer-hybrid-brussels-consultant-orange-business-dnu44lro",
+    "source": "websearch",
+    "title": "Cloud DevOps Engineer - Consultant",
+    "company": "Orange Business",
+    "location": "Brussels",
+    "contract": "",
+    "url": "https://freehire.me/jobs/cloud-devops-engineer-hybrid-brussels-consultant-orange-business-dnu44lro",
+    "date": "2026-12-28",
+    "description": "Infrastructure cloud et CI/CD sur Azure ou GCP avec Terraform, temps plein hybride à Bruxelles. Date non précisée : à vérifier."
+  },
+  {
     "id": "https://talentfair.euratechnologies.com/offres/44fde236-a213-4b49-bb77-23e0aa452f11",
     "source": "websearch",
     "title": "Développeur Front-End React (F/H)",
@@ -75,6 +152,17 @@
     "url": "https://job-boards.greenhouse.io/inthepocket/jobs/8078914",
     "date": "2026-12-21",
     "description": "Agence digitale belge (apps web/mobile), poste ingénieur logiciel ; à vérifier stack et localisation."
+  },
+  {
+    "id": "https://freehire.me/jobs/developpeur-senior-fullstack-typescript-react-nodejs-naxotech-5z5d7ch2",
+    "source": "websearch",
+    "title": "Développeur Senior Fullstack TypeScript React NodeJS",
+    "company": "Naxotech",
+    "location": "Lille",
+    "contract": "Freelance",
+    "url": "https://freehire.me/jobs/developpeur-senior-fullstack-typescript-react-nodejs-naxotech-5z5d7ch2",
+    "date": "2026-12-15",
+    "description": "Mission fullstack TypeScript, React et Node.js, hybride à Lille, 380-450 €/jour (freelance, pas un CDI). Publiée le 15/12/2026."
   },
   {
     "id": "https://jobs.lever.co/Qover/5b0a700f-ac11-4684-9ee6-484300f4c86b",
@@ -363,80 +451,14 @@
     "description": "Full-stack engineer at Belgian digital product studio In The Pocket (TypeScript/React)."
   },
   {
-    "id": "https://jobs.lever.co/sfeir/3dedba78-474e-40f9-b427-8c769c0678a0",
+    "id": "https://freehire.me/jobs/full-stack-developer-python-react-meritis-gu2nx5m7",
     "source": "websearch",
-    "title": "Développeur(euse) JavaScript expérimenté(e)",
-    "company": "SFEIR",
-    "location": "Lille",
-    "contract": "CDI",
-    "url": "https://jobs.lever.co/sfeir/3dedba78-474e-40f9-b427-8c769c0678a0",
-    "date": "2026-11-23",
-    "description": "Mid-to-senior JavaScript developer at SFEIR Lille, hybrid, permanent."
-  },
-  {
-    "id": "https://www.vdab.be/vindeenjob/vacatures/74663248/node-react-developer",
-    "source": "websearch",
-    "title": "Node React Developer",
-    "company": "Oliver James Associates",
+    "title": "Full Stack Developer Python / React",
+    "company": "MERITIS",
     "location": "Brussels",
-    "contract": "",
-    "url": "https://www.vdab.be/vindeenjob/vacatures/74663248/node-react-developer",
-    "date": "2026-11-23",
-    "description": "Senior Node.js/TypeScript/React role modernising a legacy stack, AWS or other cloud."
-  },
-  {
-    "id": "https://www.wearedevelopers.com/jobs/ext/7321959/full-stack-developer",
-    "source": "websearch",
-    "title": "Full Stack Developer",
-    "company": "Elia Group",
-    "location": "Brussels",
-    "contract": "",
-    "url": "https://www.wearedevelopers.com/jobs/ext/7321959/full-stack-developer",
-    "date": "2026-11-23",
-    "description": "Full-stack TypeScript/React/Next.js role supporting an internal platform migration to SitecoreAI."
-  },
-  {
-    "id": "https://paynovate.breezy.hr/p/6170d4d9f61401-fullstack-engineer",
-    "source": "websearch",
-    "title": "Full Stack Developer (Node.js, TypeScript, React)",
-    "company": "Paynovate",
-    "location": "Brussels",
-    "contract": "",
-    "url": "https://paynovate.breezy.hr/p/6170d4d9f61401-fullstack-engineer",
-    "date": "2026-11-23",
-    "description": "Brussels payments fintech seeking a full-stack dev strong in Node.js, TypeScript and React."
-  },
-  {
-    "id": "https://www.wearedevelopers.com/en/jobs/ext/6494871/fullstack-developer-brussels",
-    "source": "websearch",
-    "title": "Fullstack Developer (Brussels)",
-    "company": "Non précisé",
-    "location": "Brussels",
-    "contract": "CDI",
-    "url": "https://www.wearedevelopers.com/en/jobs/ext/6494871/fullstack-developer-brussels",
-    "date": "2026-11-23",
-    "description": "Permanent full-stack role in Brussels with React and Node.js; FR/NL/EN languages valued."
-  },
-  {
-    "id": "https://expleo-jobs-be-en.icims.com/jobs/54318/senior-full-stack-developer-%7c-react-%e2%80%a2-node.js-%e2%80%a2-python/job",
-    "source": "websearch",
-    "title": "Senior Full Stack Developer | React • Node.js • Python",
-    "company": "Expleo",
-    "location": "Brussels",
-    "contract": "CDI",
-    "url": "https://expleo-jobs-be-en.icims.com/jobs/54318/senior-full-stack-developer-%7c-react-%e2%80%a2-node.js-%e2%80%a2-python/job",
-    "date": "2026-11-23",
-    "description": "Permanent senior full-stack role in Brussels on React, Node.js and Python."
-  },
-  {
-    "id": "https://www.vdab.be/vindeenjob/vacatures/74964495/fullstack-engineer-scale-up-tech",
-    "source": "websearch",
-    "title": "Fullstack Engineer – Scale-up Tech",
-    "company": "Non précisé",
-    "location": "Brussels",
-    "contract": "",
-    "url": "https://www.vdab.be/vindeenjob/vacatures/74964495/fullstack-engineer-scale-up-tech",
-    "date": "2026-11-23",
-    "description": "Full-stack engineer at a Belgian tech scale-up, TypeScript/React/Node ecosystem."
+    "contract": "CDI / Freelance",
+    "url": "https://freehire.me/jobs/full-stack-developer-python-react-meritis-gu2nx5m7",
+    "date": "2026-11-30",
+    "description": "React/TypeScript avec backend Python (3 à 6 ans de Python demandés), Bruxelles. Publiée le 30/11/2026."
   }
 ]
